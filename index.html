@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ardent Fernscape · authority gardening blog</title>
+  <meta name="description" content="Deep, research-backed gardening wisdom – from soil science to permaculture design. Established 2012.">
+  <!-- Google Fonts: unique serif + sans pairing (Arvo & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome (clean icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f4ee;  /* warm paper */
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* ----- typography (unique Arvo for headings) ----- */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* ----- header / nav (clean, reading-first) ----- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; }
+    /* ----- hero (detailed, content-rich) ----- */
+    .hero {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      padding: 2.5rem 0 3rem;
+      align-items: center;
+    }
+    .hero-text h1 { font-size: 3.2rem; line-height: 1.1; margin-bottom: 1.2rem; }
+    .hero-text p { font-size: 1.15rem; color: #2d4540; max-width: 90%; }
+    .hero-meta {
+      display: flex;
+      gap: 2rem;
+      margin-top: 1.8rem;
+      font-size: 0.95rem;
+      color: #3d5f56;
+    }
+    .hero-meta i { margin-right: 6px; color: #5e8b7a; }
+    .hero-img {
+      background: #d9d2c0;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 16px 40px -12px rgba(30, 40, 30, 0.2);
+      aspect-ratio: 4/3;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="%23c3d1c0"/><circle cx="120" cy="100" r="40" fill="%235e7b5e" opacity="0.3"/><circle cx="290" cy="180" r="60" fill="%234f6b4f" opacity="0.2"/><circle cx="200" cy="220" r="30" fill="%233f5a3f" opacity="0.25"/><path d="M80 240 L320 240 L280 280 L120 280 Z" fill="%233f5a3f" opacity="0.15"/></svg>');
+      background-size: cover;
+      background-position: center;
+    }
+    /* ----- content grid (90% content, minimal images) ----- */
+    .content-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      margin: 2.5rem 0;
+    }
+    /* articles */
+    .featured-card {
+      background: white;
+      padding: 2rem 2.2rem;
+      border-radius: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+      margin-bottom: 2.8rem;
+      border: 1px solid #e5dfd4;
+      transition: 0.2s;
+    }
+    .featured-card:hover { border-color: #b7c9b5; }
+    .card-meta { font-size: 0.85rem; color: #5b756a; display: flex; gap: 1.2rem; margin: 0.5rem 0 1rem; }
+    .card-meta i { margin-right: 4px; color: #6f947f; }
+    .read-more { color: #2a5e4a; font-weight: 600; border-bottom: 2px solid #b7d0bd; display: inline-block; margin-top: 0.8rem; }
+    .read-more i { margin-left: 5px; transition: 0.2s; }
+    .read-more:hover i { transform: translateX(4px); }
+    /* sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+    .sidebar-widget {
+      background: white;
+      padding: 1.8rem 1.8rem;
+      border-radius: 28px;
+      border: 1px solid #e5dfd4;
+    }
+    .sidebar-widget h3 { font-size: 1.2rem; margin-top: 0; border-left: 4px solid #8fbc8f; padding-left: 0.8rem; }
+    .sidebar-widget ul { list-style: none; margin-top: 0.8rem; }
+    .sidebar-widget li { padding: 0.5rem 0; border-bottom: 1px solid #ede8de; }
+    .sidebar-widget li:last-child { border: 0; }
+    .sidebar-widget a { color: #1e3d3b; font-weight: 500; }
+    .sidebar-widget a:hover { color: #3b6b5a; }
+    /* beginner guides + expert resources (two column) */
+    .double-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.2rem;
+      margin: 2rem 0 2.5rem;
+    }
+    .guide-box {
+      background: #f0f0e7;
+      padding: 2rem 2rem;
+      border-radius: 28px;
+      border-left: 8px solid #7da08a;
+    }
+    .guide-box h3 { margin-top: 0; }
+    .guide-box ul { list-style: square; padding-left: 1.5rem; color: #1e3631; }
+    /* categories & trending (inline chips) */
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.2rem 0 0.5rem;
+    }
+    .chip {
+      background: #e3ddd1;
+      padding: 0.4rem 1.4rem;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #1e3631;
+      transition: 0.1s;
+    }
+    .chip:hover { background: #c7d1be; }
+    /* table & checklists (inside articles) */
+    .content-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #faf8f3;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 1.5rem 0;
+    }
+    .content-table th {
+      background: #2d4f47;
+      color: #f3f0e7;
+      font-weight: 600;
+      padding: 0.8rem 1rem;
+      text-align: left;
+    }
+    .content-table td {
+      padding: 0.8rem 1rem;
+      border-bottom: 1px solid #d9d2c0;
+    }
+    .checklist { background: #f4f7f0; padding: 1.8rem 2rem; border-radius: 28px; margin: 1.8rem 0; }
+    .checklist li { list-style: none; padding: 0.4rem 0; }
+    .checklist i { color: #467a63; margin-right: 12px; }
+    /* FAQ */
+    .faq-item { border-bottom: 1px solid #ddd6c8; padding: 1.2rem 0; }
+    .faq-item strong { font-size: 1.1rem; color: #1e3d3b; display: block; }
+    .faq-item p { margin-top: 0.2rem; color: #2d4740; }
+    /* newsletter */
+    .newsletter {
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 3rem 2.5rem;
+      border-radius: 40px;
+      margin: 2.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .newsletter h2 { color: #f0efe7; border-left-color: #b7d0bd; margin: 0; }
+    .newsletter input {
+      padding: 0.9rem 1.5rem;
+      border: 0;
+      border-radius: 60px;
+      width: 280px;
+      background: #f5f3ec;
+      font-family: 'Inter', sans-serif;
+    }
+    .newsletter button {
+      background: #b7cfb5;
+      border: 0;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      color: #1e3d3b;
+      margin-left: 0.8rem;
+      cursor: pointer;
+    }
+    /* footer */
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    /* responsiveness */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .content-grid { grid-template-columns: 1fr; }
+      .double-grid { grid-template-columns: 1fr; }
+      .newsletter { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+      .newsletter input { width: 100%; }
+      .newsletter button { margin-left: 0; width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .hero-text h1 { font-size: 2.5rem; }
+    }
+    /* minimal images – only 4 total (hero bg, featured img, category icon, infographic) */
+    .featured-img {
+      background: #d6d9cb;
+      height: 180px;
+      border-radius: 20px;
+      margin: 1.2rem 0;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200"><rect width="400" height="200" fill="%23b7c9b5"/><circle cx="180" cy="90" r="35" fill="%2359785a" opacity="0.3"/><circle cx="280" cy="130" r="45" fill="%233f5a3f" opacity="0.15"/><path d="M80 160 L320 160 L280 190 L120 190 Z" fill="%233f5a3f" opacity="0.15"/></svg>');
+      background-size: cover;
+    }
+    .category-icon {
+      background: #d9d2c0;
+      width: 100%;
+      height: 140px;
+      border-radius: 24px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140"><rect width="300" height="140" fill="%23cbd5c0"/><circle cx="90" cy="60" r="25" fill="%234f6b4f" opacity="0.3"/><circle cx="210" cy="80" r="35" fill="%233f5a3f" opacity="0.2"/></svg>');
+      background-size: cover;
+    }
+    .infographic-placeholder {
+      background: #eae6db;
+      padding: 1.5rem;
+      border-radius: 24px;
+      text-align: center;
+      font-style: italic;
+      color: #2d4f47;
+      border: 1px dashed #7b9a83;
+      margin: 2rem 0;
+    }
+    .infographic-placeholder i { font-size: 2.5rem; opacity: 0.5; margin-bottom: 0.5rem; display: block; }
+    /* utilities */
+    .mt-2 { margin-top: 2rem; }
+    .mb-1 { margin-bottom: 0.6rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <div class="nav-links">
+     <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </div>
+  </nav>
+
+  <!-- hero (detailed intro) -->
+  <div class="hero">
+    <div class="hero-text">
+      <span class="section-label"><i class="fas fa-leaf"></i> since 2012</span>
+      <h1>Soil, climate &amp; craft —<br>gardening with depth</h1>
+      <p>Ardent Fernscape is a living archive of regenerative gardening knowledge. From biodynamic compost to perennial polycultures, we cultivate evidence-based wisdom for growers who think beyond the row.</p>
+      <div class="hero-meta">
+        <span><i class="fas fa-pen-fancy"></i> 400+ articles</span>
+        <span><i class="fas fa-map-pin"></i> zone 6–9 focus</span>
+        <span><i class="fas fa-book-open"></i> 20+ in-depth tutorials</span>
+      </div>
+    </div>
+    <div class="hero-img" role="img" aria-label="hero garden landscape"></div>
+  </div>
+
+  <!-- content grid: main + sidebar -->
+  <div class="content-grid">
+    <main>
+      <!-- featured article 1 -->
+      <article class="featured-card">
+        <span class="section-label" style="background:#5b7e6b;">featured</span>
+        <h2>The art of no‑dig: building living soil</h2>
+        <div class="card-meta"><span><i class="far fa-calendar-alt"></i> 12 June 2026</span><span><i class="far fa-clock"></i> 18 min read</span></div>
+        <div class="featured-img" role="img" aria-label="featured article image"></div>
+        <p style="font-size:1.05rem;">No‑dig gardening is more than a trend — it’s a soil‑first philosophy. We break down the science of fungal networks, carbon layering, and the “lasagna” method that transforms compacted earth into a spongy, living medium. With case studies from urban allotments to market farms.</p>
+        <a href="#" class="read-more">Continue reading <i class="fas fa-arrow-right"></i></a>
+        <div style="margin-top:1.2rem; display:flex; gap:0.6rem; flex-wrap:wrap;"><span class="chip">soil biology</span><span class="chip">no-till</span><span class="chip">compost</span></div>
+      </article>
+
+      <!-- second featured -->
+      <article class="featured-card">
+        <h2>Perennial vegetables: beyond the annual row</h2>
+        <div class="card-meta"><span><i class="far fa-calendar-alt"></i> 3 June 2026</span><span><i class="far fa-clock"></i> 14 min read</span></div>
+        <p>Jerusalem artichoke, sorrel, horseradish, and asparagus — perennials are the backbone of low‑input food systems. This guide covers propagation, harvest calendars, and how to design a permanent vegetable patch that yields for decades.</p>
+        <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+        <div style="margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap;"><span class="chip">perennials</span><span class="chip">food forest</span></div>
+      </article>
+
+      <!-- in-depth tutorial (table & checklist) -->
+      <div style="margin: 3rem 0 1rem;">
+        <span class="section-label" style="background:#4a6b5a;">tutorial</span>
+        <h2>Seed starting masterclass: from sowing to transplant</h2>
+        <p>A complete walkthrough for 20+ crops, including soil blocks, bottom heat, and hardening off. Avoid the most common mistakes with our detailed timeline.</p>
+        <table class="content-table">
+          <thead><tr><th>Crop</th><th>Start (weeks before last frost)</th><th>Germination temp</th></tr></thead>
+          <tbody><tr><td>Tomato</td><td>6–8</td><td>70–75°F</td></tr><tr><td>Pepper</td><td>8–10</td><td>75–80°F</td></tr><tr><td>Broccoli</td><td>4–6</td><td>65–70°F</td></tr></tbody>
+        </table>
+        <div class="checklist">
+          <h4 style="font-family:'Arvo',serif; margin-bottom:0.8rem;"><i class="fas fa-check-circle"></i> Germination checklist</h4>
+          <ul><li><i class="fas fa-check"></i> Pre‑moisten seed mix to field capacity</li><li><i class="fas fa-check"></i> Use heat mat for warm‑season crops</li><li><i class="fas fa-check"></i> Remove dome at 80% germination</li></ul>
+        </div>
+        <a href="#" class="read-more">Full tutorial <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <!-- FAQ section -->
+      <div style="margin-top:3rem;">
+        <h2><i class="fas fa-question-circle" style="color:#5e8b7a;"></i> Frequently asked questions</h2>
+        <div class="faq-item"><strong>What is the best mulch for vegetable beds?</strong><p>Straw, leaf mould, or wood chips (aged). Each has tradeoffs — we recommend a 2‑layer approach: fine compost under coarse mulch.</p></div>
+        <div class="faq-item"><strong>How do I improve clay soil without tilling?</strong><p>Apply gypsum and organic matter (compost, manure) on top. Let worms and roots do the work — no‑dig is ideal for clay.</p></div>
+        <div class="faq-item"><strong>When should I start seeds indoors?</strong><p>Use our table above as a guide, but always cross‑check with your local frost dates. We provide a zone‑adjusted calendar in our library.</p></div>
+      </div>
+    </main>
+
+    <!-- sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-graduation-cap"></i> Beginner guides</h3>
+        <ul><li><a href="#">Raised beds 101</a></li><li><a href="#">Composting for beginners</a></li><li><a href="#">Garden planning by zone</a></li><li><a href="#">Essential tool kit</a></li></ul>
+      </div>
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-flask"></i> Expert resources</h3>
+        <ul><li><a href="#">Soil food web course</a></li><li><a href="#">Grafting workshop</a></li><li><a href="#">Permaculture design notes</a></li><li><a href="#">Seed saving protocols</a></li></ul>
+      </div>
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-tags"></i> Categories</h3>
+        <div class="chip-grid">
+          <span class="chip">vegetables</span><span class="chip">herbs</span><span class="chip">fruit</span>
+          <span class="chip">soil</span><span class="chip">design</span><span class="chip">pests</span>
+        </div>
+        <div class="category-icon" role="img" aria-label="category image"></div>
+      </div>
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-fire"></i> Trending</h3>
+        <ul><li><a href="#">No‑dig vs. tillage: long‑term study</a></li><li><a href="#">Drought‑tolerant perennials</a></li><li><a href="#">Foliar feeding myths</a></li><li><a href="#">Biochar in home gardens</a></li></ul>
+      </div>
+      <!-- infographic image (optional) -->
+      <div class="infographic-placeholder">
+        <i class="fas fa-chart-pie"></i>
+        <strong>Infographic: Nutrient cycling in polycultures</strong>
+        <p style="margin-top:0.5rem; font-size:0.95rem;">Nitrogen fixation, mycorrhizal trade, and dynamic accumulation — a visual guide to closed‑loop fertility. (available in full article)</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- double grid: beginner & expert (additional) -->
+  <div class="double-grid">
+    <div class="guide-box">
+      <h3><i class="fas fa-seedling" style="color:#2d5a48;"></i> Beginner’s corner</h3>
+      <ul><li>How to read a seed packet</li><li>Watering wisdom: deep & infrequent</li><li>5 easy crops for first‑timers</li></ul>
+      <a href="#" style="font-weight:600; color:#2d5a48;">Explore guides →</a>
+    </div>
+    <div class="guide-box" style="border-left-color:#a48d6b;">
+      <h3><i class="fas fa-leaf" style="color:#5e7b5a;"></i> Advanced practices</h3>
+      <ul><li>Grafting tomatoes for disease resistance</li><li>Mycorrhizal inoculants: when & how</li><li>Designing a 4‑season garden</li></ul>
+      <a href="#" style="font-weight:600; color:#2d5a48;">Deep dive →</a>
+    </div>
+  </div>
+
+  <!-- newsletter -->
+  <div class="newsletter">
+    <div><h2><i class="far fa-envelope"></i> The Frond Letter</h2><p style="margin-top:0.2rem; opacity:0.8;">Weekly insights, seasonal charts, and research digests.</p></div>
+    <div><input type="email" placeholder="your@email.com" aria-label="email"><button>Subscribe</button></div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="#">About</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>

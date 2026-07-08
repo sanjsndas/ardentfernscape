@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact · Ardent Fernscape</title>
+  <meta name="description" content="Reach out to the Ardent Fernscape editorial team – questions, pitches, and garden wisdom.">
+  <!-- Google Fonts: Arvo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base (mirror main style) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f4ee;
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* typography */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* ----- navbar (exact copy) ----- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .nav-links li { display: inline-block; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; cursor: default; }
+    /* ----- hero (contact specific) ----- */
+    .contact-hero {
+      padding: 2.5rem 0 1.5rem;
+    }
+    .contact-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    .contact-hero p {
+      font-size: 1.2rem;
+      color: #2d4540;
+      max-width: 75%;
+    }
+    /* ----- contact grid: form + sidebar info ----- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      margin: 2rem 0 3rem;
+    }
+    /* form card */
+    .form-card {
+      background: white;
+      padding: 2.2rem 2.5rem;
+      border-radius: 28px;
+      border: 1px solid #e5dfd4;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+    }
+    .form-card h2 {
+      margin-top: 0;
+      border-left: none;
+      padding-left: 0;
+      font-size: 1.8rem;
+    }
+    .form-group {
+      margin-bottom: 1.8rem;
+    }
+    .form-group label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.3rem;
+      color: #1e3d3b;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.8rem 1.2rem;
+      border: 1px solid #d6d0c4;
+      border-radius: 40px;
+      background: #fcfaf6;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .form-group textarea {
+      border-radius: 24px;
+      min-height: 150px;
+      resize: vertical;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #6e9f8a;
+      box-shadow: 0 0 0 3px rgba(110, 159, 138, 0.2);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+    .btn-submit {
+      background: #2d4f47;
+      color: #f0efe7;
+      border: none;
+      padding: 0.9rem 2.8rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .btn-submit:hover {
+      background: #1e3d3b;
+      transform: scale(1.02);
+    }
+    .btn-submit i { font-size: 1rem; }
+    /* sidebar widgets (contact info) */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+    }
+    .sidebar-widget {
+      background: white;
+      padding: 1.8rem 1.8rem;
+      border-radius: 28px;
+      border: 1px solid #e5dfd4;
+    }
+    .sidebar-widget h3 {
+      font-size: 1.2rem;
+      margin-top: 0;
+      border-left: 4px solid #8fbc8f;
+      padding-left: 0.8rem;
+    }
+    .sidebar-widget ul {
+      list-style: none;
+      margin-top: 0.8rem;
+    }
+    .sidebar-widget li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid #ede8de;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .sidebar-widget li:last-child { border: 0; }
+    .sidebar-widget i {
+      color: #5e8b7a;
+      width: 1.6rem;
+      text-align: center;
+    }
+    .sidebar-widget a { color: #1e3d3b; font-weight: 500; }
+    .sidebar-widget a:hover { color: #3b6b5a; }
+    .social-links {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 0.8rem;
+      flex-wrap: wrap;
+    }
+    .social-links a {
+      background: #ede8de;
+      padding: 0.4rem 1.2rem;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #1e3631;
+      transition: 0.1s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .social-links a:hover { background: #c7d1be; }
+    /* FAQ / extra contact info */
+    .faq-mini {
+      margin-top: 2rem;
+      background: #f0f0e7;
+      padding: 1.8rem 2rem;
+      border-radius: 28px;
+      border-left: 8px solid #7da08a;
+    }
+    .faq-mini h3 { margin-top: 0; }
+    .faq-mini p { margin: 0.2rem 0; }
+    /* footer */
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    /* responsiveness */
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .contact-hero p { max-width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .contact-hero h1 { font-size: 2.5rem; }
+    }
+    @media (max-width: 600px) {
+      .navbar { flex-direction: column; align-items: start; gap: 0.5rem; }
+      .nav-links { flex-wrap: wrap; gap: 1rem; }
+      .form-card { padding: 1.5rem; }
+    }
+    /* extra micro */
+    .mt-1 { margin-top: 1rem; }
+    .mb-05 { margin-bottom: 0.5rem; }
+    .chip {
+      background: #e3ddd1;
+      padding: 0.2rem 1rem;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1e3631;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (identical to main) -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" style="border-bottom-color:#6e9f8a;">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </ul>
+  </nav>
+
+  <!-- contact hero -->
+  <div class="contact-hero">
+    <span class="section-label"><i class="fas fa-paper-plane"></i> get in touch</span>
+    <h1>Let’s cultivate a conversation</h1>
+    <p>We’d love to hear from you — whether it’s a question about soil biology, a pitch for a guest article, or just a note about your garden.</p>
+  </div>
+
+  <!-- contact grid: form + sidebar -->
+  <div class="contact-grid">
+    <!-- main form -->
+    <div class="form-card">
+      <h2><i class="fas fa-feather-alt" style="color:#5e8b7a; margin-right: 10px;"></i>Send a message</h2>
+      <p style="margin-bottom: 1.5rem; color: #2d4540;">We aim to respond within 2–3 business days.</p>
+      <form id="contactForm" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Our team will get back to you soon. (Demo)');">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name"><i class="far fa-user"></i> Full name</label>
+            <input type="text" id="name" placeholder="e.g. Jamie Hawthorne" required>
+          </div>
+          <div class="form-group">
+            <label for="email"><i class="far fa-envelope"></i> Email address</label>
+            <input type="email" id="email" placeholder="gardener@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject"><i class="far fa-comment"></i> Subject</label>
+          <select id="subject">
+            <option value="general">General inquiry</option>
+            <option value="article">Article pitch / guest post</option>
+            <option value="question">Gardening question</option>
+            <option value="workshop">Workshop / collaboration</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message"><i class="far fa-edit"></i> Message</label>
+          <textarea id="message" placeholder="Tell us about your garden, your question, or your idea…" required></textarea>
+        </div>
+        <div style="display: flex; justify-content: flex-end;">
+          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send message</button>
+        </div>
+      </form>
+      <!-- subtle hint -->
+      <p style="font-size: 0.8rem; color: #5b756a; margin-top: 1rem;"><i class="fas fa-shield-alt"></i> Your info is kept confidential and never shared.</p>
+    </div>
+
+    <!-- sidebar contact info -->
+    <aside class="sidebar">
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-address-card"></i> Direct contact</h3>
+        <ul>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:hello@ardentfernscape.com">hello@ardentfernscape.com</a></li>
+          <li><i class="fas fa-phone-alt"></i> <a href="tel:+15551234567">+1 (555) 123‑4567</a></li>
+          <li><i class="fas fa-map-pin"></i> 42 Fern Lane, Zone 6b</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-users"></i> Editorial team</h3>
+        <ul>
+          <li><i class="fas fa-user-tie"></i> <strong>Dr. Iris Arden</strong> — soil ecology</li>
+          <li><i class="fas fa-user-graduate"></i> <strong>Samir Patel</strong> — permaculture design</li>
+          <li><i class="fas fa-user-edit"></i> <strong>Lea Morandi</strong> — horticulture & propagation</li>
+        </ul>
+        <p style="margin-top: 0.6rem; font-size: 0.9rem; color: #2d4540;">We’re a small, passionate team — every message is read with care.</p>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-hashtag"></i> Connect elsewhere</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="#"><i class="fab fa-bluesky"></i> Bluesky</a>
+          <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+        </div>
+        <div style="margin-top: 1rem;">
+          <span class="chip"><i class="far fa-comment-dots"></i> Discord (coming soon)</span>
+        </div>
+      </div>
+
+      <!-- mini faq / office hours -->
+      <div class="faq-mini">
+        <h3><i class="far fa-clock"></i> Office hours</h3>
+        <p><strong>Mon–Thu:</strong> 9am – 6pm (EST)</p>
+        <p><strong>Fri:</strong> 9am – 2pm</p>
+        <p style="margin-top: 0.8rem;"><i class="fas fa-tree"></i> We’re often in the garden — but we check messages regularly.</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- additional info: response time & newsletter plug (subtle) -->
+  <div style="background: #eae6db; padding: 1.8rem 2.2rem; border-radius: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 1rem 0 2rem;">
+    <div>
+      <i class="fas fa-seedling" style="color: #2d5a48; font-size: 1.6rem; margin-right: 0.8rem;"></i>
+      <span style="font-weight: 600; color: #1e3d3b;">Prefer a slower pace?</span>
+      <span style="color: #2d4540; margin-left: 0.5rem;">We also love handwritten letters — send to our PO box (request via email).</span>
+    </div>
+    <div>
+      <span style="background: #2d4f47; color: #f0efe7; padding: 0.3rem 1.5rem; border-radius: 60px; font-size: 0.9rem;"><i class="far fa-heart"></i> we reply to all</span>
+    </div>
+  </div>
+
+  <!-- footer (identical) -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="#">About</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>

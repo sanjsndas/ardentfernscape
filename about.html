@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Ardent Fernscape</title>
+  <meta name="description" content="About Ardent Fernscape – our roots, team, and gardening philosophy.">
+  <!-- Google Fonts: Arvo + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (clean icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base (same as homepage) ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f7f4ee;
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* typography */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.8rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* navbar (exactly as home) */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; }
+    /* about hero */
+    .about-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      padding: 2.5rem 0 2rem;
+      align-items: center;
+    }
+    .about-hero h1 { font-size: 3.2rem; margin-bottom: 1.2rem; }
+    .about-hero p { font-size: 1.15rem; color: #2d4540; max-width: 90%; }
+    .about-image {
+      background: #d9d2c0;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 16px 40px -12px rgba(30, 40, 30, 0.2);
+      aspect-ratio: 4/3;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="%23c3d1c0"/><circle cx="140" cy="90" r="45" fill="%235e7b5e" opacity="0.3"/><circle cx="280" cy="180" r="65" fill="%234f6b4f" opacity="0.2"/><circle cx="190" cy="230" r="35" fill="%233f5a3f" opacity="0.25"/><path d="M60 250 L340 250 L290 290 L110 290 Z" fill="%233f5a3f" opacity="0.15"/></svg>');
+      background-size: cover;
+      background-position: center;
+    }
+    /* content */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      margin: 2.5rem 0;
+    }
+    .card {
+      background: white;
+      padding: 2rem 2.2rem;
+      border-radius: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+      border: 1px solid #e5dfd4;
+      margin-bottom: 2rem;
+    }
+    .card h3 { margin-top: 0; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 1.5rem 0;
+    }
+    .team-member {
+      background: #f5f3ec;
+      border-radius: 24px;
+      padding: 1.5rem 1.2rem;
+      border-left: 6px solid #8fbc8f;
+    }
+    .team-member h4 { font-family: 'Arvo', serif; color: #1e3d3b; }
+    .team-member span { font-size: 0.9rem; color: #3d5f56; }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin: 1.5rem 0;
+    }
+    .stat-item {
+      background: #f0f0e7;
+      border-radius: 20px;
+      padding: 1.2rem;
+      text-align: center;
+    }
+    .stat-item i { font-size: 2.2rem; color: #467a63; margin-bottom: 0.3rem; }
+    .stat-item .num { font-size: 2.2rem; font-weight: 700; font-family: 'Arvo', serif; color: #1e3d3b; }
+    .sidebar-widget {
+      background: white;
+      padding: 1.8rem;
+      border-radius: 28px;
+      border: 1px solid #e5dfd4;
+      margin-bottom: 2rem;
+    }
+    .sidebar-widget h3 { margin-top: 0; border-left: 4px solid #8fbc8f; padding-left: 0.8rem; }
+    .sidebar-widget ul { list-style: none; margin-top: 0.8rem; }
+    .sidebar-widget li { padding: 0.5rem 0; border-bottom: 1px solid #ede8de; }
+    .sidebar-widget li:last-child { border: 0; }
+    .sidebar-widget a { color: #1e3d3b; font-weight: 500; }
+    .sidebar-widget a:hover { color: #3b6b5a; }
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1rem 0 0.5rem;
+    }
+    .chip {
+      background: #e3ddd1;
+      padding: 0.4rem 1.4rem;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #1e3631;
+      transition: 0.1s;
+    }
+    .chip:hover { background: #c7d1be; }
+    .about-quote {
+      background: #f0f0e7;
+      border-radius: 28px;
+      padding: 2.5rem 2.5rem;
+      font-style: italic;
+      font-size: 1.3rem;
+      border-left: 10px solid #7da08a;
+      margin: 2rem 0;
+    }
+    .about-quote cite { display: block; margin-top: 0.8rem; font-style: normal; font-weight: 600; }
+    .newsletter {
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 3rem 2.5rem;
+      border-radius: 40px;
+      margin: 2.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .newsletter h2 { color: #f0efe7; border-left-color: #b7d0bd; margin: 0; }
+    .newsletter input {
+      padding: 0.9rem 1.5rem;
+      border: 0;
+      border-radius: 60px;
+      width: 280px;
+      background: #f5f3ec;
+      font-family: 'Inter', sans-serif;
+    }
+    .newsletter button {
+      background: #b7cfb5;
+      border: 0;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      color: #1e3d3b;
+      margin-left: 0.8rem;
+      cursor: pointer;
+    }
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    @media (max-width: 900px) {
+      .about-hero { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: 1fr; }
+      .stat-grid { grid-template-columns: 1fr 1fr; }
+      .newsletter { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+      .newsletter input { width: 100%; }
+      .newsletter button { margin-left: 0; width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .about-hero h1 { font-size: 2.5rem; }
+    }
+    .about-image-small {
+      background: #d9d2c0;
+      height: 140px;
+      border-radius: 20px;
+      margin: 1rem 0;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150"><rect width="400" height="150" fill="%23b7c9b5"/><circle cx="100" cy="70" r="30" fill="%2359785a" opacity="0.3"/><circle cx="280" cy="90" r="40" fill="%233f5a3f" opacity="0.15"/></svg>');
+      background-size: cover;
+    }
+    .values-list { list-style: none; }
+    .values-list li { padding: 0.6rem 0; border-bottom: 1px solid #ede8de; }
+    .values-list i { color: #467a63; width: 1.8rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- navbar (identical to homepage) -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" style="border-bottom-color:#6e9f8a;">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </ul>
+  </nav>
+
+  <!-- about hero -->
+  <div class="about-hero">
+    <div>
+      <span class="section-label"><i class="fas fa-leaf"></i> our roots</span>
+      <h1>Gardening with depth &amp; intention</h1>
+      <p>Ardent Fernscape was founded in 2012 as a counterpoint to shallow gardening advice. We blend ecological science, traditional knowledge, and hands-on craft to help growers cultivate resilient, productive landscapes.</p>
+      <div style="display:flex; gap:2rem; margin-top:1.8rem; flex-wrap:wrap;">
+        <span><i class="fas fa-map-pin" style="color:#5e8b7a;"></i> zone 6–9 focus</span>
+        <span><i class="fas fa-users" style="color:#5e8b7a;"></i> 12+ core contributors</span>
+        <span><i class="fas fa-certificate" style="color:#5e8b7a;"></i> 100% ad‑free</span>
+      </div>
+    </div>
+    <div class="about-image" role="img" aria-label="about garden landscape"></div>
+  </div>
+
+  <!-- main content grid -->
+  <div class="about-grid">
+    <main>
+      <!-- mission card -->
+      <div class="card">
+        <h3><i class="fas fa-bullseye" style="color:#467a63;"></i> Our mission</h3>
+        <p style="font-size:1.05rem;">We believe that gardening is a radical act of care — for the soil, for the community, and for the future. Our content is rooted in peer‑reviewed research, on‑farm trials, and decades of collective experience. We prioritize long‑term fertility, biodiversity, and climate‑adaptive design.</p>
+        <div class="about-image-small" role="img" aria-label="mission visual"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:1.2rem; margin-top:1.2rem;">
+          <span class="chip"><i class="fas fa-check-circle"></i> evidence‑based</span>
+          <span class="chip"><i class="fas fa-seedling"></i> regenerative</span>
+          <span class="chip"><i class="fas fa-hand-holding-heart"></i> community‑built</span>
+        </div>
+      </div>
+
+      <!-- team -->
+      <div class="card">
+        <h3><i class="fas fa-user-friends" style="color:#467a63;"></i> Core team</h3>
+        <div class="team-grid">
+          <div class="team-member"><h4>Dr. Mira S.</h4><span>soil ecologist · 15 yrs</span><p style="margin-top:0.3rem; font-size:0.95rem;">Mycorrhizal networks, carbon farming.</p></div>
+          <div class="team-member"><h4>Elias R.</h4><span>permaculture designer · 10 yrs</span><p style="margin-top:0.3rem; font-size:0.95rem;">Polycultures, water harvesting, food forests.</p></div>
+          <div class="team-member"><h4>Naomi K.</h4><span>seed saver &amp; historian · 20 yrs</span><p style="margin-top:0.3rem; font-size:0.95rem;">Heritage varieties, propagation, biocultural preservation.</p></div>
+          <div class="team-member"><h4>James P.</h4><span>market gardener · 12 yrs</span><p style="margin-top:0.3rem; font-size:0.95rem;">No‑dig systems, crop planning, season extension.</p></div>
+        </div>
+      </div>
+
+      <!-- stats & values -->
+      <div class="card">
+        <h3><i class="fas fa-chart-simple" style="color:#467a63;"></i> Our impact</h3>
+        <div class="stat-grid">
+          <div class="stat-item"><i class="fas fa-newspaper"></i><div class="num">400+</div><div>articles &amp; guides</div></div>
+          <div class="stat-item"><i class="fas fa-video"></i><div class="num">60+</div><div>video tutorials</div></div>
+          <div class="stat-item"><i class="fas fa-globe"></i><div class="num">80+</div><div>collaborating growers</div></div>
+          <div class="stat-item"><i class="fas fa-tree"></i><div class="num">12k</div><div>trees planted in projects</div></div>
+        </div>
+        <h4 style="margin-top:1.5rem; font-family:'Arvo',serif;">Our guiding values</h4>
+        <ul class="values-list">
+          <li><i class="fas fa-leaf"></i> <strong>Soil first</strong> — every decision starts with the living matrix beneath our feet.</li>
+          <li><i class="fas fa-cloud-sun"></i> <strong>Climate resilience</strong> — designing for extremes while sequestering carbon.</li>
+          <li><i class="fas fa-hand-holding-heart"></i> <strong>Open knowledge</strong> — all our content is freely accessible, no paywalls.</li>
+          <li><i class="fas fa-seedling"></i> <strong>Perennial thinking</strong> — investing in systems that yield for generations.</li>
+        </ul>
+      </div>
+
+      <!-- quote -->
+      <div class="about-quote">
+        “The garden is not a place to escape from the world, but a place to connect with it more deeply — to learn the language of roots, seasons, and interdependence.”
+        <cite>— Ardent Fernscape manifesto, 2012</cite>
+      </div>
+    </main>
+
+    <!-- sidebar (additional about info) -->
+    <aside>
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-clock"></i> Timeline</h3>
+        <ul>
+          <li><strong>2012</strong> — launched as a print zine</li>
+          <li><strong>2015</strong> — first online course: soil biology</li>
+          <li><strong>2018</strong> — permaculture design partnership</li>
+          <li><strong>2022</strong> — 10‑year anniversary &amp; archive project</li>
+          <li><strong>2026</strong> — 400+ articles, global readership</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-book-open"></i> Featured publications</h3>
+        <ul>
+          <li><a href="#">The No‑Dig Handbook (2024)</a></li>
+          <li><a href="#">Perennial Vegetable Grower’s Guide</a></li>
+          <li><a href="#">Soil Food Web Field Manual</a></li>
+          <li><a href="#">Waterwise Garden Design</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-handshake"></i> Collaborators</h3>
+        <div class="chip-grid">
+          <span class="chip">Organic Seed Alliance</span>
+          <span class="chip">Permaculture Institute</span>
+          <span class="chip">Soil Health Network</span>
+          <span class="chip">Heritage Farm Collective</span>
+        </div>
+        <div style="background:#d9d2c0; height:100px; border-radius:20px; margin-top:1rem; background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100"><rect width="300" height="100" fill="%23c3d1c0"/><circle cx="70" cy="50" r="20" fill="%235e7b5e" opacity="0.25"/><circle cx="200" cy="60" r="25" fill="%234f6b4f" opacity="0.2"/></svg>'); background-size:cover;"></div>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-podcast"></i> Listen &amp; watch</h3>
+        <ul>
+          <li><a href="#">Podcast: “Roots &amp; Shoots”</a></li>
+          <li><a href="#">YouTube: field walk series</a></li>
+          <li><a href="#">Webinar archive (free)</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- newsletter (same as home) -->
+  <div class="newsletter">
+    <div><h2><i class="far fa-envelope"></i> The Frond Letter</h2><p style="margin-top:0.2rem; opacity:0.8;">Weekly insights, seasonal charts, and research digests.</p></div>
+    <div><input type="email" placeholder="your@email.com" aria-label="email"><button>Subscribe</button></div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>

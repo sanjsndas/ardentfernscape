@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service · Ardent Fernscape</title>
+  <meta name="description" content="Terms of Service for Ardent Fernscape – guidelines, use policy, and community standards.">
+  <!-- Google Fonts: Arvo + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base (same as homepage) ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #f7f4ee;
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* typography */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.8rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* navbar (identical to homepage) */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; }
+    /* terms hero */
+    .terms-hero {
+      padding: 2rem 0 1rem;
+    }
+    .terms-hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+    .terms-hero p { font-size: 1.15rem; color: #2d4540; max-width: 80%; }
+    /* content cards */
+    .terms-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      margin: 1.5rem 0;
+    }
+    .card {
+      background: white;
+      padding: 2rem 2.2rem;
+      border-radius: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+      border: 1px solid #e5dfd4;
+      margin-bottom: 2rem;
+    }
+    .card h3 { margin-top: 0; }
+    .card ul, .card ol { margin-left: 1.5rem; padding-left: 0.5rem; }
+    .card li { margin-bottom: 0.6rem; }
+    .sidebar-widget {
+      background: white;
+      padding: 1.8rem;
+      border-radius: 28px;
+      border: 1px solid #e5dfd4;
+      margin-bottom: 2rem;
+    }
+    .sidebar-widget h3 { margin-top: 0; border-left: 4px solid #8fbc8f; padding-left: 0.8rem; }
+    .sidebar-widget ul { list-style: none; margin-top: 0.8rem; }
+    .sidebar-widget li { padding: 0.5rem 0; border-bottom: 1px solid #ede8de; }
+    .sidebar-widget li:last-child { border: 0; }
+    .sidebar-widget a { color: #1e3d3b; font-weight: 500; }
+    .sidebar-widget a:hover { color: #3b6b5a; }
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1rem 0 0.5rem;
+    }
+    .chip {
+      background: #e3ddd1;
+      padding: 0.4rem 1.4rem;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #1e3631;
+      transition: 0.1s;
+    }
+    .chip:hover { background: #c7d1be; }
+    .terms-highlight {
+      background: #f0f0e7;
+      border-radius: 28px;
+      padding: 2rem 2.2rem;
+      border-left: 10px solid #7da08a;
+      margin: 2rem 0;
+    }
+    .terms-highlight h3 { margin-top: 0; }
+    .newsletter {
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 3rem 2.5rem;
+      border-radius: 40px;
+      margin: 2.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .newsletter h2 { color: #f0efe7; border-left-color: #b7d0bd; margin: 0; }
+    .newsletter input {
+      padding: 0.9rem 1.5rem;
+      border: 0;
+      border-radius: 60px;
+      width: 280px;
+      background: #f5f3ec;
+      font-family: 'Inter', sans-serif;
+    }
+    .newsletter button {
+      background: #b7cfb5;
+      border: 0;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      color: #1e3d3b;
+      margin-left: 0.8rem;
+      cursor: pointer;
+    }
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    @media (max-width: 900px) {
+      .terms-grid { grid-template-columns: 1fr; }
+      .newsletter { flex-direction: column; align-items: stretch; gap: 1.5rem; }
+      .newsletter input { width: 100%; }
+      .newsletter button { margin-left: 0; width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .terms-hero h1 { font-size: 2.5rem; }
+      .terms-hero p { max-width: 100%; }
+    }
+    .icon-muted { color: #467a63; width: 1.8rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- navbar (identical to homepage) -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html" style="border-bottom-color:#6e9f8a;">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </ul>
+  </nav>
+
+  <!-- terms hero -->
+  <div class="terms-hero">
+    <span class="section-label"><i class="fas fa-gavel"></i> terms of service</span>
+    <h1>Guidelines for the garden &amp; community</h1>
+    <p>By using Ardent Fernscape, you agree to cultivate a respectful, knowledgeable, and collaborative space. These terms are rooted in our core values: soil health, open knowledge, and perennial thinking.</p>
+  </div>
+
+  <!-- main content grid -->
+  <div class="terms-grid">
+    <main>
+      <!-- card: usage -->
+      <div class="card">
+        <h3><i class="fas fa-check-circle" style="color:#467a63;"></i> 1. Acceptance of terms</h3>
+        <p>By accessing this website (the “Site”), you agree to comply with and be bound by these Terms of Service (“Terms”). If you do not agree, please refrain from using the Site. We reserve the right to update these Terms at any time; your continued use constitutes acceptance of the revised Terms.</p>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-seedling" style="color:#467a63;"></i> 2. Content &amp; intellectual property</h3>
+        <ul>
+          <li><strong>Ownership:</strong> All articles, graphics, videos, and other materials on this Site are the property of Ardent Fernscape Collective or its licensors and are protected by copyright and other intellectual property laws.</li>
+          <li><strong>Permitted use:</strong> You may download, print, or share content for <strong>personal, non‑commercial</strong> use, provided you retain all copyright and attribution notices.</li>
+          <li><strong>Prohibited use:</strong> Commercial reproduction, distribution, or creation of derivative works without explicit written permission is strictly forbidden.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-users" style="color:#467a63;"></i> 3. Community standards</h3>
+        <p>We believe in respectful, evidence‑based dialogue. When participating in comments, forums, or any interactive features:</p>
+        <ul>
+          <li><i class="fas fa-check-circle" style="color:#467a63; width:1.5rem;"></i> Be kind and constructive — no harassment, trolling, or hate speech.</li>
+          <li><i class="fas fa-check-circle" style="color:#467a63; width:1.5rem;"></i> Stay on topic and cite sources when making factual claims.</li>
+          <li><i class="fas fa-check-circle" style="color:#467a63; width:1.5rem;"></i> Respect privacy — do not share personal information of others.</li>
+          <li><i class="fas fa-check-circle" style="color:#467a63; width:1.5rem;"></i> We reserve the right to moderate or remove any content that violates these guidelines.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-shield-alt" style="color:#467a63;"></i> 4. Disclaimer &amp; liability</h3>
+        <ul>
+          <li><strong>Educational purpose:</strong> All content is provided for informational and educational purposes only. It is not a substitute for professional horticultural, agricultural, or legal advice.</li>
+          <li><strong>No warranty:</strong> We make no guarantees about the accuracy, completeness, or suitability of the information. Use at your own risk.</li>
+          <li><strong>Limitation of liability:</strong> To the fullest extent permitted by law, Ardent Fernscape shall not be liable for any direct, indirect, incidental, or consequential damages arising from your use of the Site.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-link" style="color:#467a63;"></i> 5. External links</h3>
+        <p>Our Site may contain links to third‑party websites. We do not endorse or assume responsibility for the content, privacy policies, or practices of any third‑party sites. You access them at your own risk.</p>
+      </div>
+
+      <div class="terms-highlight">
+        <h3><i class="fas fa-hand-holding-heart" style="color:#467a63;"></i> 6. Our commitment to openness</h3>
+        <p>While we protect our intellectual property, we are deeply committed to the free exchange of gardening knowledge. If you wish to use our content for educational, non‑profit, or community purposes, please contact us — we are usually happy to grant permission.</p>
+        <p style="margin-top:0.5rem;"><i class="fas fa-envelope" style="color:#467a63;"></i> <a href="#" style="font-weight:600; text-decoration:underline;">permissions@ardentfernscape.org</a></p>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-clock" style="color:#467a63;"></i> 7. Changes &amp; updates</h3>
+        <p>We may revise these Terms from time to time. The date of the latest revision will be displayed at the top of this page. It is your responsibility to review them periodically. Continued use of the Site after changes are posted constitutes your acceptance of the updated Terms.</p>
+        <p><strong>Last updated:</strong> 7 July 2026</p>
+      </div>
+    </main>
+
+    <!-- sidebar -->
+    <aside>
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-bookmark"></i> Quick links</h3>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="cookies.html">Cookies Policy</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact &amp; permissions</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-gavel"></i> Key principles</h3>
+        <div class="chip-grid">
+          <span class="chip">Evidence‑based</span>
+          <span class="chip">Regenerative</span>
+          <span class="chip">Open access</span>
+          <span class="chip">Respectful</span>
+          <span class="chip">Perennial</span>
+        </div>
+        <p style="margin-top:0.8rem; font-size:0.95rem;">These terms are designed to protect our collective work and foster a thriving community of growers.</p>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3><i class="fas fa-question-circle"></i> Have questions?</h3>
+        <ul>
+          <li><a href="contact.html"><i class="fas fa-envelope" style="color:#467a63;"></i> Contact us</a></li>
+          <li><a href="#"><i class="fas fa-comment"></i> Community forum (beta)</a></li>
+          <li><a href="#"><i class="fas fa-file-alt"></i> FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget" style="background:#eef4ea;">
+        <h3><i class="fas fa-seedling" style="color:#467a63;"></i> Our philosophy</h3>
+        <p style="font-style:italic; font-size:0.95rem;">“We cultivate not just plants, but relationships — with the soil, with each other, and with future generations. These terms are a reflection of that care.”</p>
+        <p style="margin-top:0.3rem; font-weight:500;">— Ardent Fernscape</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- newsletter (same as home) -->
+  <div class="newsletter">
+    <div><h2><i class="far fa-envelope"></i> The Frond Letter</h2><p style="margin-top:0.2rem; opacity:0.8;">Weekly insights, seasonal charts, and research digests.</p></div>
+    <div><input type="email" placeholder="your@email.com" aria-label="email"><button>Subscribe</button></div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>

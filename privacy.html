@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy · Ardent Fernscape</title>
+  <meta name="description" content="Privacy policy for Ardent Fernscape – how we handle your data.">
+  <!-- Google Fonts: Arvo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base (mirror main style) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f4ee;
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* typography */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* ----- navbar (exact copy) ----- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .nav-links li { display: inline-block; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; cursor: default; }
+    /* ----- hero (privacy specific) ----- */
+    .privacy-hero {
+      padding: 2.5rem 0 1rem;
+    }
+    .privacy-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    .privacy-hero p {
+      font-size: 1.2rem;
+      color: #2d4540;
+      max-width: 75%;
+    }
+    /* ----- privacy content (card style) ----- */
+    .privacy-card {
+      background: white;
+      padding: 2.5rem 3rem;
+      border-radius: 32px;
+      border: 1px solid #e5dfd4;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+      margin: 2rem 0 3rem;
+    }
+    .privacy-card h2 {
+      margin-top: 0;
+      border-left: none;
+      padding-left: 0;
+      font-size: 1.8rem;
+    }
+    .privacy-card h3 {
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      border-left: 4px solid #8fbc8f;
+      padding-left: 0.8rem;
+    }
+    .privacy-card p {
+      margin: 0.8rem 0;
+      color: #1e2b2c;
+    }
+    .privacy-card ul {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+      list-style: square;
+      color: #1e2b2c;
+    }
+    .privacy-card ul li {
+      margin-bottom: 0.3rem;
+    }
+    .privacy-card .highlight-box {
+      background: #f0f4eb;
+      padding: 1.2rem 1.8rem;
+      border-radius: 24px;
+      border-left: 8px solid #7da08a;
+      margin: 1.5rem 0;
+    }
+    .privacy-card .highlight-box i {
+      color: #2d5a48;
+      margin-right: 0.6rem;
+    }
+    .privacy-card .chip {
+      background: #e3ddd1;
+      padding: 0.2rem 1.2rem;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1e3631;
+      display: inline-block;
+      margin-right: 0.5rem;
+    }
+    .privacy-footer-note {
+      border-top: 1px solid #d6d0c4;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      color: #3f6056;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    /* footer */
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    /* responsiveness */
+    @media (max-width: 900px) {
+      .privacy-hero p { max-width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .privacy-hero h1 { font-size: 2.5rem; }
+      .privacy-card { padding: 1.8rem; }
+    }
+    @media (max-width: 600px) {
+      .navbar { flex-direction: column; align-items: start; gap: 0.5rem; }
+      .nav-links { flex-wrap: wrap; gap: 1rem; }
+      .privacy-card { padding: 1.2rem; }
+    }
+    .mt-1 { margin-top: 1rem; }
+    .mb-05 { margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (identical to main) -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html" style="border-bottom-color:#6e9f8a;">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </ul>
+  </nav>
+
+  <!-- privacy hero -->
+  <div class="privacy-hero">
+    <span class="section-label"><i class="fas fa-lock"></i> privacy policy</span>
+    <h1>Your data, our respect</h1>
+    <p>We believe in transparency. This policy explains how Ardent Fernscape collects, uses, and safeguards any information you share with us.</p>
+  </div>
+
+  <!-- main privacy content (card) -->
+  <div class="privacy-card">
+    <h2><i class="fas fa-leaf" style="color:#5e8b7a; margin-right: 12px;"></i>Privacy Policy</h2>
+    <p><strong>Last updated:</strong> April 2026</p>
+    <p>At Ardent Fernscape, we are committed to protecting your privacy. This policy applies to all information collected through our website, email correspondence, and any other interactions you have with us.</p>
+
+    <h3>1. Information we collect</h3>
+    <p>We may collect the following types of information:</p>
+    <ul>
+      <li><strong>Personal identification:</strong> Name, email address, phone number (if provided), and any other details you voluntarily submit via forms or direct communication.</li>
+      <li><strong>Usage data:</strong> Information about how you interact with our site, such as pages visited and time spent, collected through cookies (see our <a href="cookies.html" style="color:#2d5a48; text-decoration:underline;">Cookies Policy</a>).</li>
+      <li><strong>Correspondence:</strong> Records of any messages, inquiries, or pitches you send to our editorial team.</li>
+    </ul>
+
+    <h3>2. How we use your information</h3>
+    <p>We use the information we collect to:</p>
+    <ul>
+      <li>Respond to your inquiries, comments, or article pitches.</li>
+      <li>Improve our website content and user experience.</li>
+      <li>Send periodic updates, newsletters, or gardening tips (only if you have opted in).</li>
+      <li>Maintain the security and integrity of our platform.</li>
+    </ul>
+    <div class="highlight-box">
+      <i class="fas fa-check-circle"></i> <strong>Our promise:</strong> We never sell, rent, or trade your personal data to third parties for marketing purposes. Your trust is our garden's most valuable resource.
+    </div>
+
+    <h3>3. Data storage & security</h3>
+    <p>We implement appropriate technical and organisational measures to protect your data against unauthorised access, alteration, or loss. All information is stored on secure servers, and access is limited to essential team members only.</p>
+
+    <h3>4. Your rights</h3>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Request access to the personal data we hold about you.</li>
+      <li>Ask for corrections or updates to your information.</li>
+      <li>Withdraw consent for communications at any time.</li>
+      <li>Request deletion of your data, subject to our legal obligations.</li>
+    </ul>
+    <p>To exercise any of these rights, please <a href="contact.html" style="color:#2d5a48; text-decoration:underline;">contact us</a> directly.</p>
+
+    <h3>5. Third-party services</h3>
+    <p>We may use trusted third-party tools (e.g., analytics, email platforms) that process data on our behalf. These providers are contractually bound to handle your information securely and only for the purposes we specify.</p>
+
+    <h3>6. Children's privacy</h3>
+    <p>Our website is not intended for children under 16, and we do not knowingly collect personal data from minors. If you believe we have inadvertently collected such data, please notify us immediately.</p>
+
+    <h3>7. Changes to this policy</h3>
+    <p>We may update this privacy policy occasionally to reflect changes in practices or legal requirements. Any updates will be posted on this page with a revised "last updated" date.</p>
+
+    <div class="highlight-box" style="background:#e8f0e6;">
+      <i class="fas fa-seedling" style="color:#1e3d3b;"></i> 
+      <strong>Questions?</strong> Our editorial team is here to help. Reach out at <a href="mailto:hello@ardentfernscape.com" style="color:#1e3d3b; text-decoration:underline;">hello@ardentfernscape.com</a> or via our <a href="contact.html" style="color:#1e3d3b; text-decoration:underline;">contact page</a>.
+    </div>
+
+    <!-- footer note inside card -->
+    <div class="privacy-footer-note">
+      <span><i class="far fa-calendar-alt"></i> Effective: April 2026</span>
+      <span><span class="chip"><i class="fas fa-shield-alt"></i> GDPR compliant</span> <span class="chip"><i class="fas fa-lock"></i> SSL secured</span></span>
+    </div>
+  </div>
+
+  <!-- subtle additional info: data protection contact -->
+  <div style="background: #eae6db; padding: 1.2rem 2rem; border-radius: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0 0 2rem;">
+    <div>
+      <i class="fas fa-user-shield" style="color: #2d5a48; font-size: 1.4rem; margin-right: 0.8rem;"></i>
+      <span style="font-weight: 600; color: #1e3d3b;">Data protection officer:</span>
+      <span style="color: #2d4540;">Dr. Iris Arden (available via <a href="mailto:privacy@ardentfernscape.com" style="color:#1e3d3b; text-decoration:underline;">privacy@ardentfernscape.com</a>)</span>
+    </div>
+    <div>
+      <span style="background: #2d4f47; color: #f0efe7; padding: 0.3rem 1.5rem; border-radius: 60px; font-size: 0.9rem;"><i class="far fa-heart"></i> we value your privacy</span>
+    </div>
+  </div>
+
+  <!-- footer (identical) -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="#">About</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cookies · Ardent Fernscape</title>
+  <meta name="description" content="Cookies policy for Ardent Fernscape – how we use cookies and similar technologies.">
+  <!-- Google Fonts: Arvo & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- reset & base (mirror main style) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f7f4ee;
+      color: #1e2b2c;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.5rem;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+    /* typography */
+    h1, h2, h3, h4, .logo, .hero-tagline, .card-title, .section-label {
+      font-family: 'Arvo', serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #1e3d3b;
+    }
+    h1 { font-size: 2.6rem; line-height: 1.2; }
+    h2 { font-size: 2rem; margin: 2rem 0 1rem; border-left: 6px solid #8fbc8f; padding-left: 1rem; }
+    h3 { font-size: 1.4rem; margin: 1.8rem 0 0.8rem; color: #2a4f4a; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #2d4f47;
+      color: #f0efe7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      margin-bottom: 0.5rem;
+    }
+    /* ----- navbar (exact copy) ----- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0 0.8rem;
+      border-bottom: 2px solid #d6d0c4;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1e3d3b;
+      letter-spacing: -0.5px;
+    }
+    .logo i { color: #5e8b7a; margin-right: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      align-items: center;
+      list-style: none;
+    }
+    .nav-links a { color: #2b4440; transition: 0.2s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+    .nav-links a:hover { border-bottom-color: #6e9f8a; }
+    .nav-links li { display: inline-block; }
+    .search-icon { color: #4c6d62; font-size: 1.1rem; cursor: default; }
+    /* ----- hero (cookies specific) ----- */
+    .cookies-hero {
+      padding: 2.5rem 0 1rem;
+    }
+    .cookies-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    .cookies-hero p {
+      font-size: 1.2rem;
+      color: #2d4540;
+      max-width: 75%;
+    }
+    /* ----- privacy/cookies card style ----- */
+    .privacy-card {
+      background: white;
+      padding: 2.5rem 3rem;
+      border-radius: 32px;
+      border: 1px solid #e5dfd4;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.02);
+      margin: 2rem 0 3rem;
+    }
+    .privacy-card h2 {
+      margin-top: 0;
+      border-left: none;
+      padding-left: 0;
+      font-size: 1.8rem;
+    }
+    .privacy-card h3 {
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      border-left: 4px solid #8fbc8f;
+      padding-left: 0.8rem;
+    }
+    .privacy-card p {
+      margin: 0.8rem 0;
+      color: #1e2b2c;
+    }
+    .privacy-card ul {
+      margin: 0.8rem 0 1.2rem 1.8rem;
+      list-style: square;
+      color: #1e2b2c;
+    }
+    .privacy-card ul li {
+      margin-bottom: 0.3rem;
+    }
+    .privacy-card .highlight-box {
+      background: #f0f4eb;
+      padding: 1.2rem 1.8rem;
+      border-radius: 24px;
+      border-left: 8px solid #7da08a;
+      margin: 1.5rem 0;
+    }
+    .privacy-card .highlight-box i {
+      color: #2d5a48;
+      margin-right: 0.6rem;
+    }
+    .privacy-card .chip {
+      background: #e3ddd1;
+      padding: 0.2rem 1.2rem;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1e3631;
+      display: inline-block;
+      margin-right: 0.5rem;
+    }
+    .privacy-footer-note {
+      border-top: 1px solid #d6d0c4;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      font-size: 0.9rem;
+      color: #3f6056;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    /* footer */
+    .footer {
+      border-top: 2px solid #d6d0c4;
+      padding: 2rem 0 1rem;
+      margin-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: #3f6056;
+    }
+    .footer-links a { margin-right: 2rem; font-weight: 500; }
+    /* responsiveness */
+    @media (max-width: 900px) {
+      .cookies-hero p { max-width: 100%; }
+      h1 { font-size: 2.2rem; }
+      .cookies-hero h1 { font-size: 2.5rem; }
+      .privacy-card { padding: 1.8rem; }
+    }
+    @media (max-width: 600px) {
+      .navbar { flex-direction: column; align-items: start; gap: 0.5rem; }
+      .nav-links { flex-wrap: wrap; gap: 1rem; }
+      .privacy-card { padding: 1.2rem; }
+    }
+    .mt-1 { margin-top: 1rem; }
+    .mb-05 { margin-bottom: 0.5rem; }
+    /* cookie banner simulation (informative) */
+    .cookie-banner-sim {
+      background: #eef2eb;
+      border-radius: 60px;
+      padding: 0.8rem 1.8rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin: 0.5rem 0 1rem;
+    }
+    .cookie-banner-sim i {
+      color: #2d5a48;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (identical to main) -->
+  <nav class="navbar">
+    <div class="logo"><i class="fas fa-seedling"></i> Ardent Fernscape</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html" style="border-bottom-color:#6e9f8a;">Cookies Policy</a></li>
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </ul>
+  </nav>
+
+  <!-- cookies hero -->
+  <div class="cookies-hero">
+    <span class="section-label"><i class="fas fa-cookie-bite"></i> cookies policy</span>
+    <h1>Our cookie philosophy</h1>
+    <p>We use cookies to improve your experience, understand how our site is used, and to personalise content. This page explains what cookies we use and how you can manage them.</p>
+  </div>
+
+  <!-- main cookies content (card) -->
+  <div class="privacy-card">
+    <h2><i class="fas fa-cookie" style="color:#5e8b7a; margin-right: 12px;"></i>Cookies Policy</h2>
+    <p><strong>Last updated:</strong> April 2026</p>
+    <p>Like many websites, Ardent Fernscape uses cookies and similar technologies to help deliver a better, more tailored experience. This policy outlines our approach and gives you control over your preferences.</p>
+
+    <!-- simulated cookie banner note -->
+    <div class="cookie-banner-sim">
+      <i class="fas fa-info-circle"></i> <span style="font-weight:500;">Our cookie banner:</span> when you first visit, you'll see a clear opt-in/out choice. Your preferences are stored securely.
+    </div>
+
+    <h3>1. What are cookies?</h3>
+    <p>Cookies are small text files stored on your device (computer, tablet, or mobile) when you visit a website. They are widely used to make websites work more efficiently, remember your preferences, and provide insights to site owners.</p>
+
+    <h3>2. Types of cookies we use</h3>
+    <p>We categorise cookies as follows:</p>
+    <ul>
+      <li><strong>Strictly necessary:</strong> Essential for the website to function (e.g., security, session management). These do not require consent.</li>
+      <li><strong>Performance / analytics:</strong> Help us understand how visitors interact with our site (e.g., pages visited, time on site). We use this data to improve content and usability.</li>
+      <li><strong>Functional:</strong> Remember choices you make (such as language or region) to provide a more personalised experience.</li>
+      <li><strong>Targeting / advertising:</strong> We do <em>not</em> use third-party advertising cookies, but we may use limited first-party tracking for audience insights (always with consent).</li>
+    </ul>
+
+    <h3>3. How we use analytics</h3>
+    <p>We use a privacy-friendly analytics tool that anonymises IP addresses and does not share data with third parties. This helps us count visits and see which articles resonate with our readers.</p>
+    <div class="highlight-box">
+      <i class="fas fa-chart-simple"></i> <strong>Your data, anonymised:</strong> All analytics data is aggregated and cannot be used to identify you personally. We never track across other sites.
+    </div>
+
+    <h3>4. Your consent and control</h3>
+    <p>When you first arrive on our site, you will see a cookie banner that allows you to:</p>
+    <ul>
+      <li>Accept all optional cookies.</li>
+      <li>Reject all non-essential cookies.</li>
+      <li>Customise your preferences (e.g., accept analytics but not functional).</li>
+    </ul>
+    <p>You can change your preferences at any time by clicking the "Cookie Settings" link in the footer, or by clearing your browser cookies and revisiting the site.</p>
+
+    <h3>5. Third-party cookies</h3>
+    <p>We do not embed third-party tracking or advertising cookies. However, if you interact with embedded content (e.g., a YouTube video), those platforms may set their own cookies. We encourage you to review their policies.</p>
+
+    <h3>6. How to manage cookies in your browser</h3>
+    <p>Most browsers allow you to manage cookie settings through the "Preferences" or "Settings" menu. You can usually:</p>
+    <ul>
+      <li>See which cookies are stored and delete them individually.</li>
+      <li>Block third-party cookies.</li>
+      <li>Block all cookies (though this may affect site functionality).</li>
+    </ul>
+    <p>For more detailed guidance, visit <a href="https://www.aboutcookies.org" target="_blank" style="color:#2d5a48; text-decoration:underline;">aboutcookies.org</a>.</p>
+
+    <h3>7. Updates to this policy</h3>
+    <p>We may revise this Cookies Policy to reflect changes in technology or legal requirements. Any updates will be posted on this page with a new "last updated" date.</p>
+
+    <div class="highlight-box" style="background:#e8f0e6;">
+      <i class="fas fa-seedling" style="color:#1e3d3b;"></i> 
+      <strong>Questions about cookies?</strong> Write to our data protection officer at <a href="mailto:privacy@ardentfernscape.com" style="color:#1e3d3b; text-decoration:underline;">privacy@ardentfernscape.com</a>.
+    </div>
+
+    <!-- footer note inside card -->
+    <div class="privacy-footer-note">
+      <span><i class="far fa-calendar-alt"></i> Effective: April 2026</span>
+      <span>
+        <span class="chip"><i class="fas fa-shield-alt"></i> ePrivacy compliant</span>
+        <span class="chip"><i class="fas fa-check-circle"></i> consent-first</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- additional info: cookie preference mock -->
+  <div style="background: #eae6db; padding: 1.2rem 2rem; border-radius: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0 0 2rem;">
+    <div>
+      <i class="fas fa-sliders-h" style="color: #2d5a48; font-size: 1.4rem; margin-right: 0.8rem;"></i>
+      <span style="font-weight: 600; color: #1e3d3b;">Manage your cookie choices:</span>
+      <span style="color: #2d4540;"> <a href="#" style="color:#1e3d3b; text-decoration:underline; font-weight:500;">Open preferences</a> (simulated)</span>
+    </div>
+    <div>
+      <span style="background: #2d4f47; color: #f0efe7; padding: 0.3rem 1.5rem; border-radius: 60px; font-size: 0.9rem;"><i class="fas fa-cookie"></i>  respect your privacy</span>
+    </div>
+  </div>
+
+  <!-- footer (identical) -->
+  <footer class="footer">
+    <div>© 2026 Ardent Fernscape Collective · cultivated with care</div>
+    <div class="footer-links">
+      <a href="#">About</a><a href="#">Contact</a><a href="privacy.html">Privacy</a><a href="#">Archive</a>
+    </div>
+  </footer>
+
+</div> <!-- container -->
+</body>
+</html>
